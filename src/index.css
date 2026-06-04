@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Greycliff CF Figma 001 ─────────────────────────────────────── */
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-Thin.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-ThinOblique.otf') format('opentype');
+  font-weight: 100;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-ExtraLight.otf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-ExtraLightOblique.otf') format('opentype');
+  font-weight: 200;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-Light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-LightOblique.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-RegularOblique.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-MediumOblique.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-DemiBold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-DemiBoldOblique.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-BoldOblique.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-ExtraBold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-ExtraBoldOblique.otf') format('opentype');
+  font-weight: 800;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-Heavy.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Greycliff CF';
+  src: url('/Fonts/GreycliffCFFigma001-HeavyOblique.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+}
+
+/* ─── Design tokens ─────────────────────────────────────────────── */
+:root {
+  /* Text */
+  --color-text-title:   #001D3D;
+  --color-text-gray-500: #64748B;
+  --color-text-gray-600: #475569;
+  --color-text-brand:   #3956E8;
+  --color-text-white:   #FFFFFF;
+
+  /* Backgrounds */
+  --color-bg-page:      #F3F6F9;
+  --color-bg-white:     #FFFFFF;
+  --color-bg-input:     #F3F6F9;
+  --color-bg-gray-100:  #F3F6F9;
+  --color-bg-blue-50:   #EFF6FF;
+
+  /* Borders */
+  --color-border-200:   #E0E6ED;
+  --color-border-300:   #BCCCDE;
+
+  /* Brand */
+  --color-brand:        #3956E8;
+  --color-brand-hover:  #2D45C9;
+
+  /* Shadows */
+  --shadow-card:  0px 8px 18px rgba(0, 29, 61, 0.05);
+  --shadow-modal: 0px 20px 60px rgba(0, 29, 61, 0.15);
+}
+
+/* ─── Font ───────────────────────────────────────────────────────── */
+* {
+  font-family: 'Greycliff CF', 'Greycliff CF Figma 001', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Reset ──────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; overflow: hidden; }
+
+/* ─── Scrollbar ──────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #BCCCDE; border-radius: 99px; }
+
+/* ─── Utilities ──────────────────────────────────────────────────── */
+.font-semibold { font-weight: 600; }
+.font-medium   { font-weight: 500; }
+
+/* Tab active bottom bar */
+.tab-active-bar {
+  background: var(--color-brand);
+}
